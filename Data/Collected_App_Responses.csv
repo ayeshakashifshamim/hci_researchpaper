@@ -1,0 +1,40 @@
+Participant,App,App order,Assistance recorded,All tasks completed,Too many steps (0–5),Next-step difficulty (0–5),Lack of control (0–5; wording unverified),Correction difficulty (0–5),Observer note,Source row,Raw assistance,Raw completion,Raw steps,Raw next,Raw control,Raw correction
+P1,Carrefour,1,No,Yes,5,3,3,0,"app can be simple, to remove go in cart",5,no,yes,5,3,3,0
+P1,Naheed,2,No,Yes,3,0,1,0,better than carefore,5,no,yes,3,0,1,0
+P1,pandamart,3,No,Yes,3,0,0,0,,5,no,yes,3,0,0,0
+P2,Carrefour,1,No,Yes,0,0,0,0,,7,no,yes,0,0,0,0
+P2,Naheed,2,Yes,No,5,5,5,4,"make interface simpler, keep items saamne",7,yes,no,5,5,5,4
+P2,pandamart,3,Yes,,4,1,0,0,,7,yes,,4,1,0,0
+P3,Carrefour,1,No,Yes,0,1,1,0,,9,no,yes,0,1,1,0
+P3,Naheed,2,No,No,4,3,3,1,steps reduce,9,no,no,4,3,3,1
+P3,pandamart,3,No,,0,0,0,0,perfect,9,no,,0,0,0,0
+P4,Carrefour,2,No,Yes,0,1,0,0,,11,no,yes,0,1,0,0
+P4,Naheed,3,No,Yes,0,0,0,0,,11,no,yes,0,0,0,0
+P4,pandamart,1,Yes,Yes,0,0,2,0,location / delivery issue,11,little,yes,0,0,2,0
+P5,Carrefour,2,Yes,,2,4,3,1,first time hard to learn,13,"yes, couldn't find option to add",,2,4,3,1
+P5,Naheed,3,No,,,,,,,13,no,,no,yes,,
+P5,pandamart,1,Yes,,2,5,3,0,app fine,13,yes,,2,5,3,0
+P6,Carrefour,2,Yes,,0,0,0,0,"better because quicker, everything is more saamne and intuitive",15,yes,,0,0,0,0
+P6,Naheed,3,Yes,,1,,,1,,15,yes,,1,,,1
+P6,pandamart,1,Yes,,1,1,2,0,,15,yes,,1,1,2,0
+P10,Carrefour,,,,,3,5,3,worsttt - didnt know what was happening,23,,,,3,5,3
+P10,Naheed,,Yes,,1,4,2,2,icon was,23,yes,,1,4,2,2
+P10,pandamart,,,,2,1,4,2,,23,,,2,1,4,2
+P15,Carrefour,2,,,2,2,3,,lag + confusing,31,,,2,2,3,
+P15,Naheed,1,No,,1,2,1,0,search can be better,31,no,,1,2,1,0
+P15,pandamart,3,Yes,,,,,,,31,yes,,,,,
+P16,Carrefour,1,No,,,2,2,2.5,smoother,33,no,,,2,2,2.5
+P16,Naheed,2,No,,,1,1,,smooth,33,no,,,1,1,
+P16,pandamart,3,Yes,Yes,1,1,1,1,,33,yes,yes,1,1,1,1
+P17,Carrefour,3,,,3,4,3,1,"no list, like other apps. increasing quantity doesnt show increased price",35,,,3,4,3,1
+P17,Naheed,2,Yes,,3,4,3,1,should have categories like kravemart. should have better search. doesn't auto correct typos,35,"yes, couldn't find bread. twice",,3,4,3,1
+P17,pandamart,1,Yes,,,3,4,2,,35,yes,,,3,4,2
+P18,Carrefour,3,,,1,1,1,1,smoother,37,,,1,1,1,1
+P18,Naheed,2,No,,1,2,2,1,easier to search compared to pandamart,37,no,,1,2,2,1
+P18,pandamart,1,Yes,,2,2,2,1,,37,yes,,2,2,2,1
+P19,Carrefour,2,,,1,2,2,1,,39,,,1,2,2,1
+P19,Naheed,1,Yes,,2,3,3,2,"common items can be higher, more accessible",39,yes,,2,3,3,2
+P19,pandamart,3,Yes,,4,4,3,2,multiple shops option,39,yes,,4,4,3,2
+P20,Carrefour,2,,,2,3,2,3,"slower, text less visible",40,,,2,3,2,3
+P20,Naheed,1,,,1,1,1,1,text is nice more visible than carrefore,40,,,1,1,1,1
+P20,pandamart,3,,,3,2,1,2,difficulty bread,40,,,3,2,1,2

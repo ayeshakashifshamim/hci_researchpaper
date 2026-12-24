@@ -1,0 +1,25 @@
+ID,Group,Age,Screener_0_10,App_order
+L01,L,45,1,Carrefour / Naheed / pandamart
+L02,L,18,4,Carrefour / pandamart / Naheed
+L03,L,23,4,Naheed / Carrefour / pandamart
+L04,L,28,5,Naheed / pandamart / Carrefour
+L05,L,31,2,pandamart / Carrefour / Naheed
+L06,L,34,2,pandamart / Naheed / Carrefour
+L07,L,38,1,Carrefour / Naheed / pandamart
+L08,L,42,5,Carrefour / pandamart / Naheed
+L09,L,46,5,Naheed / Carrefour / pandamart
+L10,L,49,5,Naheed / pandamart / Carrefour
+L11,L,53,1,pandamart / Carrefour / Naheed
+L12,L,58,1,pandamart / Naheed / Carrefour
+O01,O,62,9,Carrefour / Naheed / pandamart
+O02,O,78,2,Carrefour / pandamart / Naheed
+O03,O,60,10,Naheed / Carrefour / pandamart
+O04,O,64,6,Naheed / pandamart / Carrefour
+O05,O,65,6,pandamart / Carrefour / Naheed
+O06,O,67,3,pandamart / Naheed / Carrefour
+O07,O,69,2,Carrefour / Naheed / pandamart
+O08,O,70,6,Carrefour / pandamart / Naheed
+O09,O,72,4,Naheed / Carrefour / pandamart
+O10,O,74,3,Naheed / pandamart / Carrefour
+O11,O,76,9,pandamart / Carrefour / Naheed
+O12,O,80,7,pandamart / Naheed / Carrefour

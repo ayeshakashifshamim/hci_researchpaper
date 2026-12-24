@@ -1,0 +1,16 @@
+Application,Task,Independent completion (%),Mean effort (1–7),Route mechanism
+Carrefour,T1,54.2,3.88,Springboard (Home) → list/category rail + product grid (results) → detail sheet
+Carrefour,T2,50,3.79,Detail/grid → Add/+ stepper → bottom Cart tab
+Carrefour,T3,75,3.25,List (basket) → inline minus/quantity control → updated list
+Carrefour,T4,54.2,3.58,List (basket) → item removal control → updated list
+Carrefour,T5,37.5,4.33,List (basket) → checkout action → review summary
+Naheed,T1,62.5,3.83,Search → textual list → product grid → product detail
+Naheed,T2,41.7,4.25,Detail → add action → inline stepper → cart shortcut → list
+Naheed,T3,50,3.54,List → inline minus/quantity control → list
+Naheed,T4,58.3,3.33,List → delete icon → updated list
+Naheed,T5,54.2,4.42,List → checkout button → textual summary
+pandamart,T1,50,4.38,Springboard (Home) → store category springboard/grid or carousel → detail
+pandamart,T2,70.8,3.88,Detail → add action → stepper → View your cart/cart icon → list
+pandamart,T3,50,3.79,List → inline quantity control → list
+pandamart,T4,70.8,3.71,List → remove/trash control → updated list
+pandamart,T5,45.8,4.62,List → checkout/progress action → textual review

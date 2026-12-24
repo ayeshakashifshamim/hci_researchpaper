@@ -1,0 +1,11 @@
+Issue,Application,Evidence,Source type,Frequency status,Design implication
+Unintended bundle addition,Carrefour,Five selected recommendations with a separate Add to cart action,Screenshot and retrospective team observation,Approximately five sessions recalled; verify before prevalence calculation,Opt-in recommendations and distinct action label
+Small text and dense cards,Carrefour,Small labels and dense product information,Team observation and screenshot,Not coded,Larger text and clearer hierarchy
+Roman Urdu query mismatch,Carrefour,pyaaz did not retrieve onions; English and Urdu script did,Team reported check,Tested examples only,Language aliases
+Typo tolerance,Carrefour,oniion returns onion results,Supplied screenshot,One illustrated query,Retain forgiving matching
+Autocomplete relevance,Naheed,Onion suggestions include long shampoo names; submitted query returns onions first,Screenshot and team observation,Not coded,Prioritize grocery suggestions
+Spelling sensitivity and Roman Urdu,Naheed,Some typos returned no results; pyaaz and sabzi reportedly worked,Team reported check,Tested examples only,Separate typo handling from language support
+Wrong search scope,Foodpanda entry,Restaurants active for grocery query; switch to Shops required,Screenshot and retrospective team observation,No verified denominator; do not use recalled 80–90%,Explicit grocery search scope
+Store-context confusion,Foodpanda entry,Products grouped under multiple shops,Screenshot and retrospective team observation,Not coded,Persistent store identity
+Category-first discovery,Across apps,Browse vegetables or bakery before searching,Retrospective team observation,Not coded,Support visual browsing alongside search
+Generic query wording,Across apps,Bread before Dawn; some vegetables before onion,Retrospective team observation,No verified denominator; do not use recalled 80%,Broad product queries and category aliases

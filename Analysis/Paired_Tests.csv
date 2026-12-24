@@ -1,0 +1,7 @@
+Metric,A,B,W,p_raw,p_Holm
+Independent,Carrefour,Naheed,109.5,0.8311704095417624,1.0
+Independent,Carrefour,pandamart,88.5,0.5204662489300453,1.0
+Independent,Naheed,pandamart,74.0,0.6083421300111111,1.0
+Mental_effort,Carrefour,Naheed,89.0,0.5495956979066463,0.644933316553328
+Mental_effort,Carrefour,pandamart,52.0,0.08318113087743724,0.24954339263231173
+Mental_effort,Naheed,pandamart,105.5,0.322466658276664,0.644933316553328

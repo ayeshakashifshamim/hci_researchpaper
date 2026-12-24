@@ -1,0 +1,19 @@
+﻿Application,Navigation style,Status,Screens / controls,,Interpretation
+Carrefour,Bottom tab,Present,"Home, Categories, MyCLUB, Cart, Profile",,Persistent global destinations; Cart is available from results.
+Carrefour,Top tab,Not established,"Filters, Categories, Sort are top-row controls, not confirmed top tabs",,Do not count filter buttons as tabs.
+Carrefour,Springboard,Present (scrollable variant),"Home category icons: Meat & Poultry, Fruit & Vegetables, Frozen Food, Bakery",,Category launch points within a horizontal strip.
+Carrefour,List,Present,Search suggestions; vertical category rail; basket item list,,Text suggestions and category/item navigation.
+Carrefour,Network,Not established,Related-product links and recommendations exist; network structure not established,,Cross-links do not alone establish a network architecture.
+Carrefour,Carousel / grid / search,Present,"Promotional carousel, two-column product grid, search bar; quantity controls and detail sheet",,"Additional interface components, not the five anchor categories."
+Naheed,Bottom tab,Not visible,"Home and search results show top bar, no bottom global tab strip",,"Cart icon at top is a shortcut, not a bottom tab."
+Naheed,Top tab,Not established,Sort/Filter header actions; no confirmed tab switching,,Filter and sort are actions.
+Naheed,Springboard,Present,"Popular Categories: Groceries & Pets, Health & Beauty, All Categories, etc.",,Grid of category entry points.
+Naheed,List,Present,Textual autocomplete suggestions; basket item rows,,Long suggestion labels can distract from the grocery target.
+Naheed,Network,Not established,No explicit network navigation confirmed,,Product and category links alone are insufficient.
+Naheed,Carousel / grid / search,Present,"Home promotional banner, product grid, text search, hamburger icon, cart shortcut",,Hamburger drawer content not confirmed; top cart shortcut and quantity stepper confirmed.
+Foodpanda / pandamart,Bottom tab,Present,"Food, Grocery, Search, Carts, Account on platform home",,Platform-level entry and multi-cart navigation.
+Foodpanda / pandamart,Top tab,Present,Restaurants / Shops in global results; store category and product-detail tabs,,Changes scope or content within a screen.
+Foodpanda / pandamart,Springboard,Present,"Home service icons (pandamart, Grocery); in-store category grid",,Direct pandamart launch and grocery categories.
+Foodpanda / pandamart,List,Present,"Shop results list, text suggestions, All carts and cart item rows",,Store selection introduces a further decision.
+Foodpanda / pandamart,Network,Not established,Related products and store links exist; network topology not established,,Do not infer network navigation from recommendations.
+Foodpanda / pandamart,Carousel / grid / search,Present,Promotional carousel; horizontal product rows; product grid; global and store search; detail modal,,Search scope and store context must remain explicit.
